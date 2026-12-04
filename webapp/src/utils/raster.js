@@ -36,7 +36,7 @@ const rasterCopy = {
       anomaly: "Scostamento del 2026 rispetto alla storia dello stesso punto.",
       climatology: "**Media storica** estiva dello stesso punto: riferimento 2013-2026.",
       persistenceTemporal: "Numero di estati in cui il punto è stato **anomalo rispetto alla propria storia**.",
-      persistenceStructural: "Numero di estati in cui il punto è rientrato nel **top 5% delle aree con la temperatura di superficie più alta** della città.",
+      persistenceStructural: "Numero di estati in cui il punto è rientrato nel **top 10% delle aree con la temperatura di superficie più alta** della città.",
       uhei: "Indice sintetico: più alto significa maggiore esposizione a temperature di superficie elevate.",
       ndvi: "Indice di vegetazione: più alto significa più verde osservabile.",
       albedo: "Riflettanza: più alto significa superfici riflettenti.",
@@ -74,7 +74,7 @@ const rasterCopy = {
       anomaly: "Departure of 2026 from the history of the same point.",
       climatology: "**Historical mean** summer value for the same point: 2013-2026 reference.",
       persistenceTemporal: "Number of summers in which the point was **anomalous compared with its own history**.",
-      persistenceStructural: "Number of summers in which the point ranked within the city's **top 5% by surface temperature**.",
+      persistenceStructural: "Number of summers in which the point ranked within the city's **top 10% by surface temperature**.",
       uhei: "Synthetic index: higher values mean greater exposure to high surface temperatures.",
       ndvi: "Vegetation index: higher values mean more observable greenery.",
       albedo: "Reflectance: higher values mean reflective surfaces.",
@@ -241,8 +241,8 @@ function rasterContext(layer, value, language = "it") {
     }
     if (rounded === 3 || rounded === 11) {
       return isEnglish
-        ? "This point combines a long-term structural heat signal with an anomalous behaviour in 2026."
-        : "Questo punto combina un segnale di caldo strutturale di lungo periodo con un comportamento anomalo nel 2026.";
+        ? "This point is in Bologna's top 10% by surface temperature in 2026 and also behaved anomalously compared with its own history."
+        : "Questo punto è nel 10% di Bologna con la temperatura di superficie più alta nel 2026 e si è comportato anche in modo anomalo rispetto alla propria storia.";
     }
     return isEnglish
       ? "This point does not show a chronic or anomalous critical pattern in the selected classification."
@@ -330,8 +330,8 @@ function rasterContext(layer, value, language = "it") {
     case "persistenceStructural":
       if (value <= 0) {
         return isEnglish
-          ? "This point does not enter Bologna's top 5% by surface temperature in the available series."
-          : "Questo punto non entra nel 5% di Bologna con la temperatura di superficie più alta nella serie disponibile.";
+          ? "This point does not enter Bologna's top 10% by surface temperature in the available series."
+          : "Questo punto non entra nel 10% di Bologna con la temperatura di superficie più alta nella serie disponibile.";
       }
       if (value < 2) {
         return isEnglish

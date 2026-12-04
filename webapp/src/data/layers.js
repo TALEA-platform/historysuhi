@@ -167,7 +167,7 @@ export const view2Layers = {
     title: "Aree cronicamente calde",
     subtitle: "Zone che in molti anni rientrano tra quelle con la temperatura di superficie più alta della città",
     description:
-      "Mostra quante volte ogni punto è rientrato nel **top 5% delle aree con la temperatura di superficie più alta** di Bologna. In questa lettura, 'cronico' indica una criticità ripetuta nello spazio urbano, anno dopo anno.",
+      "Mostra quante volte ogni punto è rientrato nel **top 10% delle aree con la temperatura di superficie più alta** di Bologna. In questa lettura, 'cronico' indica una criticità ripetuta nello spazio urbano, anno dopo anno.",
     explanation: "Serve a riconoscere le zone che spesso hanno la temperatura di superficie più alta della città, anche quando non risultano anomale rispetto alla propria storia.",
     details: [
       "Il numero può arrivare a 14 perché la visualizzazione copre 14 estati, dal 2013 al 2026.",
@@ -202,13 +202,13 @@ export const view2Layers = {
     id: "chronicVsAnomalous2025",
     title: "Caldo cronico e anomalie 2026",
     subtitle: "Distingue criticità storiche e criticità emerse nel 2026",
-    description: "Incrocia le aree nel top 5% delle temperature del 2026 con le anomalie dello stesso anno. Serve a distinguere le criticità storiche da quelle emerse nell'ultimo anno disponibile.",
+    description: "Incrocia le aree nel top 10% delle temperature del 2026 con le anomalie dello stesso anno. Serve a distinguere le criticità storiche da quelle emerse nell'ultimo anno disponibile.",
     explanation:
       "Arancio indica caldo cronico; viola indica anomalia del 2026; il colore più scuro indica entrambe le condizioni nello stesso luogo.",
     details: [
-      "Cronico significa che il punto è nel **top 5% delle aree con la temperatura di superficie più alta** dell'anno selezionato (2026).",
+      "Cronico significa che il punto è nel **top 10% delle aree con la temperatura di superficie più alta** dell'anno selezionato (2026).",
       "Anomalo 2026 significa che nel 2026 il punto è stato **anomalo rispetto alla propria storia**.",
-      "La classe entrambe segnala luoghi già critici che nel 2026 sono stati anche fuori dal normale.",
+      "La classe entrambe segnala luoghi nel top 10% del 2026 che nello stesso anno sono stati anche fuori dal loro normale.",
     ],
     inspectNote: "Questa classe combina due letture: caldo strutturale rispetto alla città e anomalia del 2026 rispetto alla storia del punto.",
     legendTitle: "4 classi",
@@ -223,7 +223,7 @@ export const view2Layers = {
     id: "structuralVsTemporal",
     title: "Caldo cronico e caldo anomalo",
     subtitle: "Distingue le zone da sempre calde da quelle spesso anomale",
-    description: "Incrocia, sull'intero periodo 2013-2026, quante volte una zona è stata nel **top 5% delle aree con la temperatura di superficie più alta** e quante volte è stata **anomala rispetto alla propria storia**.",
+    description: "Incrocia, sull'intero periodo 2013-2026, quante volte una zona è stata nel **top 10% delle aree con la temperatura di superficie più alta** e quante volte è stata **anomala rispetto alla propria storia**.",
     explanation: "",
     details: [
       "La tinta arancio aumenta con gli anni di caldo cronico.",
@@ -267,11 +267,11 @@ export const view3Layers = {
     legendTitle: "Esposizione al caldo",
     legendType: "uhei",
     legend: ["molto favorita", "favorita", "intermedia", "esposta", "molto esposta"],
-    numericLegend: ["0.90", "1.58", "2.25"],
+    numericLegend: ["0.90", "1.61", "2.32"],
     dataUrl: raster("UHEI_2026_summer_30m.tif"),
     noDataLabel: "Acqua (esclusa dall'indice)",
     noDataDescription: "Qui almeno metà della superficie è acqua (corsi d'acqua, laghi o mare). L'indice non viene calcolato: l'acqua non ha verde e riflette poca luce, quindi risulterebbe \"esposta\" anche se non è una zona di calore. Il suo effetto rinfrescante resta visibile nelle temperature delle rive.",
-    raster: { palette: "uhei", range: [0.90, 2.25], alpha: 255, waterMaskUrl: raster("water_mask_2026_30m.tif"), transparentValues: [0] },
+    raster: { palette: "uhei", range: [0.90, 2.32], alpha: 255, waterMaskUrl: raster("water_mask_2026_30m.tif"), transparentValues: [0] },
     className: "layer-uhei",
   },
   ndvi: {
@@ -335,11 +335,11 @@ export const view3Layers = {
     legendTitle: "Temperatura e verde",
     legendType: "diverging",
     legend: ["bassa e verde", "intermedio", "alta e poco verde"],
-    numericLegend: ["-0.86", "0", "+0.45"],
+    numericLegend: ["-0.90", "0", "+0.57"],
     dataUrl: raster("HVI_2026_summer_30m.tif"),
     noDataLabel: "Acqua (esclusa dall'indice)",
     noDataDescription: "Qui almeno metà della superficie è acqua (corsi d'acqua, laghi o mare). L'indice non viene calcolato: l'acqua non ha verde e riflette poca luce, quindi risulterebbe \"esposta\" anche se non è una zona di calore. Il suo effetto rinfrescante resta visibile nelle temperature delle rive.",
-    raster: { palette: "diverging", range: [-0.86, 0.45], neutral: 0, alpha: 255, waterMaskUrl: raster("water_mask_2026_30m.tif") },
+    raster: { palette: "diverging", range: [-0.90, 0.57], neutral: 0, alpha: 255, waterMaskUrl: raster("water_mask_2026_30m.tif") },
     className: "layer-hvi",
   },
   hri: {

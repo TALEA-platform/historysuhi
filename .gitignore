@@ -16,3 +16,6 @@ pnpm-debug.log*
 
 
 .tmp/
+
+# Data of code/00_data_pipeline.ipynb (GEE exports and derived files)
+code/data/

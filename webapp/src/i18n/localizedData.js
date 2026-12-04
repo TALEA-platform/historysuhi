@@ -197,7 +197,7 @@ const englishLayerOverrides = {
       title: "Chronically hot areas",
       subtitle: "Places that rank among the city's areas with the highest surface temperature in many years",
       description:
-        "Shows how many times each point ranked within the **top 5% of areas with the highest surface temperature** in Bologna. Here 'chronic' means a repeated critical condition in urban space, year after year.",
+        "Shows how many times each point ranked within the **top 10% of areas with the highest surface temperature** in Bologna. Here 'chronic' means a repeated critical condition in urban space, year after year.",
       explanation:
         "Use it to identify places that often have the highest surface temperature in the city, even when they are not anomalous compared with their own history.",
       details: [
@@ -228,13 +228,13 @@ const englishLayerOverrides = {
       title: "Chronic heat and 2026 anomalies",
       subtitle: "Separates long-term critical areas from those that emerged in 2026",
       description:
-        "Crosses the top 5% of surface temperatures in 2026 with anomalies in the same year. It helps distinguish long-standing critical areas from those that emerged in the latest available year.",
+        "Crosses the top 10% of surface temperatures in 2026 with anomalies in the same year. It helps distinguish long-standing critical areas from those that emerged in the latest available year.",
       explanation:
         "Orange indicates chronic heat; purple indicates a 2026 anomaly; the darker colour indicates both conditions in the same location.",
       details: [
-        "Chronic means that the point falls within the **top 5% of areas with the highest surface temperature** of the selected year (2026).",
+        "Chronic means that the point falls within the **top 10% of areas with the highest surface temperature** of the selected year (2026).",
         "Anomalous 2026 means that in 2026 the point was **anomalous compared with its own history**.",
-        "The both class marks places that were already critical and in 2026 also behaved outside the norm.",
+        "The both class marks places in the 2026 top 10% that in the same year also behaved outside their norm.",
       ],
       inspectNote: "This class combines two readings: structural heat compared with the city and the 2026 anomaly compared with the point's own history.",
       legendTitle: "4 classes",
@@ -244,7 +244,7 @@ const englishLayerOverrides = {
       title: "Chronic heat and anomalous heat",
       subtitle: "Separates places that are always hot from those often anomalous",
       description:
-        "Crosses, for the full 2013-2026 period, how many times an area ranked in the **top 5% of areas with the highest surface temperature** and how many times it was **anomalous compared with its own history**.",
+        "Crosses, for the full 2013-2026 period, how many times an area ranked in the **top 10% of areas with the highest surface temperature** and how many times it was **anomalous compared with its own history**.",
       explanation:
         "",
       details: [

@@ -1,0 +1,12 @@
+numpy==2.4.4
+pandas==3.0.2
+rasterio==1.5.0
+geopandas==1.1.3
+pyogrio==0.12.1
+pyproj==3.7.2
+shapely==2.1.2
+rasterstats==0.20.0
+matplotlib==3.10.9
+jupyterlab
+# optional: boundary download from OpenStreetMap (section 5)
+osmnx==2.1.0

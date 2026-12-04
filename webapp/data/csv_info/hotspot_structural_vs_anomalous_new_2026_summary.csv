@@ -1,2 +1,2 @@
 year,structural_percentile,structural_threshold,temporal_z_threshold,valid_pixel_count,structural_count,anomalous_count,none_count,structural_only_count,anomalous_only_count,both_count
-2026,95.0,46.47414016723633,1.0,324656,16217,32123,282489,10044,25950,6173
+2026,90.0,45.0693359375,1.0,156437,15642,11094,132238,13105,8557,2537
